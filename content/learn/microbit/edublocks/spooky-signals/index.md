@@ -130,7 +130,7 @@ When you shake the micro:bit, the ghost clears from its screen, and the word GHO
 :::
 
 :::step{title="Download your code"}
-Your environment detector is ready to transfer to the micro:bit.
+Your spooky signals is ready to transfer to the micro:bit.
 
 1. Connect the micro:bit to your computer using the micro USB cable.
 2. In EduBlocks, select **Connect**.
