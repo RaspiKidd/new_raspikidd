@@ -49,7 +49,7 @@ Before you start, you’ll import the tools your code needs. Each step adds a li
 First, let’s create a new EduBlocks project.
 
 1. Open your favourite web browser. We recommend either Google Chrome or Microsoft Edge.
-2. In the address bar, type [app.edublocks.org](app.edublocks.org).
+2. In the address bar, type [app.edublocks.org](https://app.edublocks.org/).
 3. Select **micro:bit** under **Create New Project**.
 4. Name your project **Spooky Signals**, and make sure **Blocks** is selected under **Type**.
 5. Select **Create** to open the micro:bit code editor.
