@@ -3,7 +3,7 @@
         <Header />
         <div class="mx-auto max-w-3xl text-base/7 text-gray-700 py-24 sm:py-32">
             <p class="text-base/7 font-semibold text-gray-900">
-                Last Updated: 26th October 2026
+                Last Updated: 14th December 2026
             </p>
             <h1 class="mt-2 font-semibold tracking-tight text-pretty text-brand-dark sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl">
                 Terms of Booking
@@ -38,8 +38,8 @@
                             stroke-width="2" stroke="currentColor" class="absolute left-1 top-1 h-6 w-7 text-brand">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
                         </svg>
-                        Sessions run on Wednesdays from 5:00 pm to 6:00 pm, from 4th November to 9th December 
-                        2026. Each session lasts one hour.
+                        Sessions run on Wednesdays from 5:00 pm to 6:00 pm, from 13th January to 17th February 
+                        2027. Each session lasts one hour.
                     </dt>
                 </div>
                 <div class="relative ml-8 pl-9 text-xl">
@@ -48,8 +48,8 @@
                             stroke-width="2" stroke="currentColor" class="absolute left-1 top-1 h-6 w-7 text-brand">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
                         </svg>
-                        There are eight places per session. Single session and block bookings share the same 
-                        eight places, and block bookings take priority.
+                        There are 4 places per session. Single session and block bookings share the same 
+                        4 places, and block bookings take priority.
                     </dt>
                 </div>
                 <div class="relative ml-8 pl-9 text-xl">
